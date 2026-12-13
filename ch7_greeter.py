@@ -1,3 +1,6 @@
+# Practice with input
+# Ask a user to enter their name, and then greet them with their input
+
 name = input("Please enter your name: ")
 print(f"Hello {name}")
 
