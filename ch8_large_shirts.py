@@ -1,0 +1,13 @@
+# Modify the make_shirt() function so that shirts are large by default with a
+# message that reads "I love Python". Make a large shirt and a medium shirt
+# with the default message, and a shirt of any size with a different message.
+
+
+def make_shirt(size='Large', message='I love Python'):
+    """using inputs for size and custom message, print a message to the user
+     confirming their selections"""
+    print("Please review your order details before continuing to payment.") 
+    print(f"Size: {size} \nMessage: {message}\n")
+make_shirt()
+make_shirt(size='Medium')
+make_shirt('Small', 'I love learning Python!')
